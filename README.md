@@ -79,7 +79,7 @@ APEX GO is a companion, not a substitute for the display, motor controller, brak
 
 ### Live cockpit and ride recording
 
-The cockpit brings navigation and available bike data together in a smooth interface designed for 60 FPS animation. A connected display can provide live speed, battery level, and assist status; available readings depend on the hardware and firmware. Display controls, including assist level and lights, are available for compatible setups. Actual animation performance depends on the device and system load.
+The cockpit brings navigation and available bike data together in a smooth interface designed for 60 FPS animation. A connected display can provide live speed, battery level, and assist status; available readings depend on the hardware and firmware. Display controls, including assist level and lights, are available for compatible setups. With the matching experimental N22 display patch and motor firmware, the riding mode can also be changed while the bike is stopped. Actual animation performance depends on the device and system load.
 
 Ride recording can save a session to a CSV file with available bike telemetry and recent GPS coordinates. View recording status in the app; completed files are published to the device's `Download/ApexDrive/Telemetry/` folder for the rider to access or copy. Recorded CSV sessions can be imported and analyzed using the companion application [Apex Telemetry](https://github.com/j4ckp0t85/apex-telemetry).
 
